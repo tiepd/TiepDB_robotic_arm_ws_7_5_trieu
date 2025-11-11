@@ -1,0 +1,291 @@
+[0.288s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.288s] DEBUG:colcon:Parsed command line arguments: Namespace(allow_overriding=[], ament_cmake_args=None, base_paths=['.'], build_base='build', catkin_cmake_args=None, catkin_skip_building_tests=False, cmake_args=None, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, cmake_target=None, cmake_target_skip_unavailable=False, continue_on_error=False, event_handlers=None, executor='parallel', ignore_user_meta=False, install_base='install', log_base=None, log_level=None, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7c6cc95f7a60>>, merge_install=False, metas=['./colcon.meta'], packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_end=None, packages_ignore=None, packages_ignore_regex=None, packages_select=None, packages_select_build_failed=False, packages_select_by_dep=None, packages_select_regex=None, packages_select_test_failures=False, packages_skip=None, packages_skip_build_finished=False, packages_skip_by_dep=None, packages_skip_regex=None, packages_skip_test_passed=False, packages_skip_up_to=None, packages_start=None, packages_up_to=None, packages_up_to_regex=None, parallel_workers=8, paths=None, symlink_install=False, test_result_base=None, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7c6cc95f7a60>, verb_name='build', verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7c6cc958d640>)
+[0.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.385s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.385s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.385s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.396s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extensions ['ignore', 'ignore_ament_install']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extension 'ignore'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extension 'ignore_ament_install'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extensions ['colcon_pkg']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extension 'colcon_pkg'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extensions ['colcon_meta']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extension 'colcon_meta'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extensions ['ros']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extension 'ros'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extensions ['cmake', 'python']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extension 'cmake'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extension 'python'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extensions ['python_setup_py']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment) by extension 'python_setup_py'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extensions ['ignore', 'ignore_ament_install']
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extension 'ignore'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extension 'ignore_ament_install'
+[0.397s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extensions ['colcon_pkg']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extension 'colcon_pkg'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extensions ['colcon_meta']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extension 'colcon_meta'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extensions ['ros']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extension 'ros'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extensions ['cmake', 'python']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extension 'cmake'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extension 'python'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extensions ['python_setup_py']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/RL_algorithms_basic) by extension 'python_setup_py'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extensions ['ignore', 'ignore_ament_install']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extension 'ignore'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extension 'ignore_ament_install'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extensions ['colcon_pkg']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extension 'colcon_pkg'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extensions ['colcon_meta']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extension 'colcon_meta'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extensions ['ros']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extension 'ros'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extensions ['cmake', 'python']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extension 'cmake'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extension 'python'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extensions ['python_setup_py']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/data) by extension 'python_setup_py'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extensions ['ignore', 'ignore_ament_install']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extension 'ignore'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extension 'ignore_ament_install'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extensions ['colcon_pkg']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extension 'colcon_pkg'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extensions ['colcon_meta']
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extension 'colcon_meta'
+[0.398s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extensions ['ros']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extension 'ros'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extensions ['cmake', 'python']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extension 'cmake'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extension 'python'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extensions ['python_setup_py']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/images) by extension 'python_setup_py'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_doosan_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_doosan_pkg) by extension 'ignore'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_doosan_pkg) by extension 'ignore_ament_install'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_doosan_pkg) by extensions ['colcon_pkg']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_doosan_pkg) by extension 'colcon_pkg'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_doosan_pkg) by extensions ['colcon_meta']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_doosan_pkg) by extension 'colcon_meta'
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_doosan_pkg) by extensions ['ros']
+[0.399s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_doosan_pkg) by extension 'ros'
+[0.401s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotic_arm_environment/my_doosan_pkg' with type 'ros.ament_python' and name 'my_doosan_pkg'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_environment_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_environment_pkg) by extension 'ignore'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_environment_pkg) by extension 'ignore_ament_install'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_environment_pkg) by extensions ['colcon_pkg']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_environment_pkg) by extension 'colcon_pkg'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_environment_pkg) by extensions ['colcon_meta']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_environment_pkg) by extension 'colcon_meta'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_environment_pkg) by extensions ['ros']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_environment_pkg) by extension 'ros'
+[0.402s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotic_arm_environment/my_environment_pkg' with type 'ros.ament_python' and name 'my_environment_pkg'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_sphere_pkg) by extensions ['ignore', 'ignore_ament_install']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_sphere_pkg) by extension 'ignore'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_sphere_pkg) by extension 'ignore_ament_install'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_sphere_pkg) by extensions ['colcon_pkg']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_sphere_pkg) by extension 'colcon_pkg'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_sphere_pkg) by extensions ['colcon_meta']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_sphere_pkg) by extension 'colcon_meta'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_sphere_pkg) by extensions ['ros']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/robotic_arm_environment/my_sphere_pkg) by extension 'ros'
+[0.402s] DEBUG:colcon.colcon_core.package_identification:Package 'src/robotic_arm_environment/my_sphere_pkg' with type 'ros.ament_python' and name 'my_sphere_pkg'
+[0.402s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.402s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.402s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.402s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.402s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.415s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.415s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.416s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 201 installed packages in /opt/ros/foxy
+[0.422s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 3 installed packages in /opt/ros/noetic
+[0.422s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_doosan_pkg' build argument 'cmake_args' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_doosan_pkg' build argument 'cmake_target' from command line to 'None'
+[0.444s] Level 5:colcon.colcon_core.verb:set package 'my_doosan_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_doosan_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_doosan_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_doosan_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_doosan_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_doosan_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_doosan_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.445s] DEBUG:colcon.colcon_core.verb:Building package 'my_doosan_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_doosan_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg', 'merge_install': False, 'path': '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_doosan_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_environment_pkg' build argument 'cmake_args' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_environment_pkg' build argument 'cmake_target' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_environment_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_environment_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_environment_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_environment_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_environment_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_environment_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_environment_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.445s] DEBUG:colcon.colcon_core.verb:Building package 'my_environment_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_environment_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg', 'merge_install': False, 'path': '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_environment_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_sphere_pkg' build argument 'cmake_args' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_sphere_pkg' build argument 'cmake_target' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_sphere_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_sphere_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_sphere_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_sphere_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_sphere_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_sphere_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[0.445s] Level 5:colcon.colcon_core.verb:set package 'my_sphere_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.445s] DEBUG:colcon.colcon_core.verb:Building package 'my_sphere_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_sphere_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg', 'merge_install': False, 'path': '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_sphere_pkg', 'symlink_install': False, 'test_result_base': None}
+[0.445s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.446s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.446s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_doosan_pkg' with build type 'ament_python'
+[0.446s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_doosan_pkg', 'ament_prefix_path')
+[0.447s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.447s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/my_doosan_pkg/hook/ament_prefix_path.ps1'
+[0.448s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/my_doosan_pkg/hook/ament_prefix_path.dsv'
+[0.448s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/my_doosan_pkg/hook/ament_prefix_path.sh'
+[0.448s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.449s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.449s] DEBUG:colcon.colcon_core.shell:Ignoring prefix path '/home/tiepdb/catkin_ws/devel'
+[0.451s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_environment_pkg' with build type 'ament_python'
+[0.451s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_environment_pkg', 'ament_prefix_path')
+[0.451s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/my_environment_pkg/hook/ament_prefix_path.ps1'
+[0.452s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/my_environment_pkg/hook/ament_prefix_path.dsv'
+[0.452s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/my_environment_pkg/hook/ament_prefix_path.sh'
+[0.452s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.452s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.453s] DEBUG:colcon.colcon_core.shell:Ignoring prefix path '/home/tiepdb/catkin_ws/devel'
+[0.454s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_sphere_pkg' with build type 'ament_python'
+[0.455s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_sphere_pkg', 'ament_prefix_path')
+[0.455s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/my_sphere_pkg/hook/ament_prefix_path.ps1'
+[0.456s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/my_sphere_pkg/hook/ament_prefix_path.dsv'
+[0.456s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/my_sphere_pkg/hook/ament_prefix_path.sh'
+[0.456s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.456s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.457s] DEBUG:colcon.colcon_core.shell:Ignoring prefix path '/home/tiepdb/catkin_ws/devel'
+[0.576s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_doosan_pkg'
+[0.577s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.577s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.577s] DEBUG:colcon.colcon_core.shell:Ignoring prefix path '/home/tiepdb/catkin_ws/devel'
+[0.688s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_environment_pkg'
+[0.689s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.689s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.689s] DEBUG:colcon.colcon_core.shell:Ignoring prefix path '/home/tiepdb/catkin_ws/devel'
+[0.801s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_sphere_pkg'
+[0.801s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.801s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.802s] DEBUG:colcon.colcon_core.shell:Ignoring prefix path '/home/tiepdb/catkin_ws/devel'
+[1.097s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_doosan_pkg': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_doosan_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_doosan_pkg build --build-base /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_doosan_pkg/build install --record /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_doosan_pkg/install.log --single-version-externally-managed install_data
+[1.102s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_environment_pkg': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_environment_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_environment_pkg build --build-base /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_environment_pkg/build install --record /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_environment_pkg/install.log --single-version-externally-managed install_data
+[1.104s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_sphere_pkg': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_sphere_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_sphere_pkg build --build-base /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_sphere_pkg/build install --record /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_sphere_pkg/install.log --single-version-externally-managed install_data
+[1.250s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_sphere_pkg' returned '0': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_sphere_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_sphere_pkg build --build-base /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_sphere_pkg/build install --record /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_sphere_pkg/install.log --single-version-externally-managed install_data
+[1.251s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg' for CMake module files
+[1.252s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg' for CMake config files
+[1.252s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/lib'
+[1.252s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/bin'
+[1.252s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/lib/pkgconfig/my_sphere_pkg.pc'
+[1.253s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/lib/python3.8/site-packages'
+[1.253s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_sphere_pkg', 'pythonpath')
+[1.253s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/my_sphere_pkg/hook/pythonpath.ps1'
+[1.253s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/my_sphere_pkg/hook/pythonpath.dsv'
+[1.254s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/my_sphere_pkg/hook/pythonpath.sh'
+[1.254s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/bin'
+[1.254s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_sphere_pkg)
+[1.254s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/my_sphere_pkg/package.ps1'
+[1.255s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/my_sphere_pkg/package.dsv'
+[1.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/my_sphere_pkg/package.sh'
+[1.255s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/my_sphere_pkg/package.bash'
+[1.256s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/my_sphere_pkg/package.zsh'
+[1.256s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_sphere_pkg/share/colcon-core/packages/my_sphere_pkg)
+[1.257s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg' for CMake module files
+[1.257s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_environment_pkg' returned '0': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_environment_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_environment_pkg build --build-base /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_environment_pkg/build install --record /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_environment_pkg/install.log --single-version-externally-managed install_data
+[1.258s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg' for CMake config files
+[1.258s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/lib'
+[1.258s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/bin'
+[1.258s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/lib/pkgconfig/my_environment_pkg.pc'
+[1.258s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/lib/python3.8/site-packages'
+[1.258s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_environment_pkg', 'pythonpath')
+[1.258s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/my_environment_pkg/hook/pythonpath.ps1'
+[1.259s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/my_environment_pkg/hook/pythonpath.dsv'
+[1.259s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/my_environment_pkg/hook/pythonpath.sh'
+[1.259s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/bin'
+[1.259s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_environment_pkg)
+[1.259s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/my_environment_pkg/package.ps1'
+[1.260s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/my_environment_pkg/package.dsv'
+[1.260s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/my_environment_pkg/package.sh'
+[1.260s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/my_environment_pkg/package.bash'
+[1.260s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/my_environment_pkg/package.zsh'
+[1.260s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_environment_pkg/share/colcon-core/packages/my_environment_pkg)
+[1.278s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg' for CMake module files
+[1.278s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/src/robotic_arm_environment/my_doosan_pkg' returned '0': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_doosan_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_doosan_pkg build --build-base /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_doosan_pkg/build install --record /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/my_doosan_pkg/install.log --single-version-externally-managed install_data
+[1.278s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg' for CMake config files
+[1.278s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/lib'
+[1.278s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/bin'
+[1.278s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/lib/pkgconfig/my_doosan_pkg.pc'
+[1.279s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/lib/python3.8/site-packages'
+[1.279s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_doosan_pkg', 'pythonpath')
+[1.279s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/my_doosan_pkg/hook/pythonpath.ps1'
+[1.279s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/my_doosan_pkg/hook/pythonpath.dsv'
+[1.279s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/my_doosan_pkg/hook/pythonpath.sh'
+[1.279s] Level 1:colcon.colcon_core.environment:checking '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/bin'
+[1.279s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_doosan_pkg)
+[1.279s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/my_doosan_pkg/package.ps1'
+[1.280s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/my_doosan_pkg/package.dsv'
+[1.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/my_doosan_pkg/package.sh'
+[1.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/my_doosan_pkg/package.bash'
+[1.280s] INFO:colcon.colcon_core.shell:Creating package script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/my_doosan_pkg/package.zsh'
+[1.280s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/my_doosan_pkg/share/colcon-core/packages/my_doosan_pkg)
+[1.281s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.281s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.281s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[1.281s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.319s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[1.319s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.319s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.319s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.319s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[1.320s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.320s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/local_setup.ps1'
+[1.320s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/_local_setup_util_ps1.py'
+[1.321s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/setup.ps1'
+[1.321s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/local_setup.sh'
+[1.321s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/_local_setup_util_sh.py'
+[1.322s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/setup.sh'
+[1.322s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/local_setup.bash'
+[1.322s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/setup.bash'
+[1.323s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/local_setup.zsh'
+[1.323s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/setup.zsh'

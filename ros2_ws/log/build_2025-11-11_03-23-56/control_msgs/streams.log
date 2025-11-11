@@ -1,0 +1,68 @@
+[0.037s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/control_msgs': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs -DCMAKE_INSTALL_PREFIX=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/control_msgs
+[0.387s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.387s] -- Found PythonInterp: /home/tiepdb/venvs/rosrl/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.387s] -- Using PYTHON_EXECUTABLE: /home/tiepdb/venvs/rosrl/bin/python3
+[0.387s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.387s] -- Found builtin_interfaces: 1.0.0 (/opt/ros/foxy/share/builtin_interfaces/cmake)
+[0.467s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.470s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[6.633s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.655s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[6.662s] -- Found action_msgs: 1.0.0 (/opt/ros/foxy/share/action_msgs/cmake)
+[6.693s] -- Found geometry_msgs: 2.0.5 (/opt/ros/foxy/share/geometry_msgs/cmake)
+[6.732s] -- Found trajectory_msgs: 2.0.5 (/opt/ros/foxy/share/trajectory_msgs/cmake)
+[6.774s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[6.841s] -- Found PythonInterp: /home/tiepdb/venvs/rosrl/bin/python3 (found version "3.8.10") 
+[6.870s] CMake Error at /opt/ros/foxy/share/rosidl_adapter/cmake/rosidl_adapt_interfaces.cmake:60 (message):
+[6.870s]   execute_process(/home/tiepdb/venvs/rosrl/bin/python3 -m rosidl_adapter
+[6.870s]   --package-name control_msgs --arguments-file
+[6.870s]   /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/control_msgs/rosidl_adapter__arguments__control_msgs.json
+[6.870s]   --output-dir
+[6.870s]   /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/control_msgs/rosidl_adapter/control_msgs
+[6.870s]   --output-file
+[6.870s]   /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/control_msgs/rosidl_adapter/control_msgs.idls)
+[6.870s]   returned error code 1:
+[6.870s] 
+[6.871s]   AttributeError processing template 'msg.idl.em'
+[6.871s] 
+[6.871s]   Traceback (most recent call last):
+[6.871s] 
+[6.871s]     File "/opt/ros/foxy/lib/python3.8/site-packages/rosidl_adapter/resource/__init__.py", line 51, in evaluate_template
+[6.871s]       em.BUFFERED_OPT: True,
+[6.871s] 
+[6.871s]   AttributeError: module 'em' has no attribute 'BUFFERED_OPT'
+[6.871s] 
+[6.871s]   
+[6.871s] 
+[6.871s]   During handling of the above exception, another exception occurred:
+[6.871s] 
+[6.871s]   
+[6.871s] 
+[6.871s]   Traceback (most recent call last):
+[6.871s] 
+[6.871s]     File "/usr/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+[6.871s]       return _run_code(code, main_globals, None,
+[6.871s]     File "/usr/lib/python3.8/runpy.py", line 87, in _run_code
+[6.871s]       exec(code, run_globals)
+[6.871s]     File "/opt/ros/foxy/lib/python3.8/site-packages/rosidl_adapter/__main__.py", line 19, in <module>
+[6.871s]       sys.exit(main())
+[6.871s]     File "/opt/ros/foxy/lib/python3.8/site-packages/rosidl_adapter/main.py", line 53, in main
+[6.871s]       abs_idl_file = convert_to_idl(
+[6.871s]     File "/opt/ros/foxy/lib/python3.8/site-packages/rosidl_adapter/__init__.py", line 19, in convert_to_idl
+[6.871s]       return convert_msg_to_idl(
+[6.871s]     File "/opt/ros/foxy/lib/python3.8/site-packages/rosidl_adapter/msg/__init__.py", line 39, in convert_msg_to_idl
+[6.871s]       expand_template('msg.idl.em', data, output_file, encoding='iso-8859-1')
+[6.871s]     File "/opt/ros/foxy/lib/python3.8/site-packages/rosidl_adapter/resource/__init__.py", line 23, in expand_template
+[6.871s]       content = evaluate_template(template_name, data)
+[6.871s]     File "/opt/ros/foxy/lib/python3.8/site-packages/rosidl_adapter/resource/__init__.py", line 69, in evaluate_template
+[6.871s]       _interpreter.shutdown()
+[6.871s] 
+[6.871s]   AttributeError: 'NoneType' object has no attribute 'shutdown'
+[6.871s] 
+[6.871s] Call Stack (most recent call first):
+[6.871s]   /opt/ros/foxy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:130 (rosidl_adapt_interfaces)
+[6.871s]   CMakeLists.txt:50 (rosidl_generate_interfaces)
+[6.871s] 
+[6.871s] 
+[6.871s] -- Configuring incomplete, errors occurred!
+[6.871s] See also "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/control_msgs/CMakeFiles/CMakeOutput.log".

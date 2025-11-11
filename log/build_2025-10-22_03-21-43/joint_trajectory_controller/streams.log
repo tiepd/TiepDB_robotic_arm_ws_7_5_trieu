@@ -1,0 +1,77 @@
+[0.733s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/joint_trajectory_controller': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/realtime_tools:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/realtime_tools:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/realtime_tools/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/ros2_controllers/joint_trajectory_controller -DCMAKE_INSTALL_PREFIX=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/joint_trajectory_controller
+[0.893s] -- The C compiler identification is GNU 9.4.0
+[1.247s] -- The CXX compiler identification is GNU 9.4.0
+[1.404s] -- Check for working C compiler: /usr/bin/cc
+[1.511s] -- Check for working C compiler: /usr/bin/cc -- works
+[1.511s] -- Detecting C compiler ABI info
+[1.650s] -- Detecting C compiler ABI info - done
+[1.655s] -- Detecting C compile features
+[1.655s] -- Detecting C compile features - done
+[1.656s] -- Check for working CXX compiler: /usr/bin/c++
+[1.771s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.772s] -- Detecting CXX compiler ABI info
+[1.949s] -- Detecting CXX compiler ABI info - done
+[1.955s] -- Detecting CXX compile features
+[1.955s] -- Detecting CXX compile features - done
+[1.957s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.970s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.970s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[2.075s] -- Found angles: 1.12.6 (/opt/ros/foxy/share/angles/cmake)
+[2.076s] -- Found controller_interface: 0.11.0 (/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/cmake)
+[2.275s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.278s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[3.600s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[4.973s] -- Found FastRTPS: /opt/ros/foxy/include  
+[7.790s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[9.864s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[9.865s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.866s] -- Looking for pthread.h
+[9.993s] -- Looking for pthread.h - found
+[9.993s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[10.125s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[10.125s] -- Looking for pthread_create in pthreads
+[10.270s] -- Looking for pthread_create in pthreads - not found
+[10.270s] -- Looking for pthread_create in pthread
+[10.453s] -- Looking for pthread_create in pthread - found
+[10.453s] -- Found Threads: TRUE  
+[10.589s] -- Found realtime_tools: 2.2.0 (/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/realtime_tools/share/realtime_tools/cmake)
+[10.639s] -- Found ament_cmake_gtest: 0.9.12 (/opt/ros/foxy/share/ament_cmake_gtest/cmake)
+[10.639s] -- Found controller_manager: 0.11.0 (/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/cmake)
+[10.673s] -- Found ros2_control_test_assets: 0.11.0 (/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets/share/ros2_control_test_assets/cmake)
+[10.674s] -- Found gtest sources under '/opt/ros/foxy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[10.676s] -- Check if compiler accepts -pthread
+[10.879s] -- Check if compiler accepts -pthread - yes
+[11.023s] -- Configuring done
+[11.081s] -- Generating done
+[11.103s] -- Build files have been written to: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/joint_trajectory_controller
+[11.111s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/joint_trajectory_controller' returned '0': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/realtime_tools:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/realtime_tools:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/realtime_tools/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/ros2_controllers/joint_trajectory_controller -DCMAKE_INSTALL_PREFIX=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/joint_trajectory_controller
+[11.115s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/joint_trajectory_controller': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/realtime_tools:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/realtime_tools:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/realtime_tools/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/joint_trajectory_controller -- -j8 -l8
+[11.685s] [35m[1mScanning dependencies of target gtest[0m
+[11.685s] [35m[1mScanning dependencies of target gtest_main[0m
+[11.685s] [35m[1mScanning dependencies of target joint_trajectory_controller[0m
+[11.685s] [  6%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[11.685s] [ 13%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+[11.685s] [ 20%] [32mBuilding CXX object CMakeFiles/joint_trajectory_controller.dir/src/joint_trajectory_controller.cpp.o[0m
+[11.685s] [ 26%] [32mBuilding CXX object CMakeFiles/joint_trajectory_controller.dir/src/trajectory.cpp.o[0m
+[11.685s] [ 33%] [32m[1mLinking CXX static library libgtest_main.a[0m
+[11.685s] [ 33%] Built target gtest_main
+[12.823s] [ 40%] [32m[1mLinking CXX static library libgtest.a[0m
+[12.856s] [ 40%] Built target gtest
+[12.864s] [35m[1mScanning dependencies of target test_load_joint_trajectory_controller[0m
+[12.898s] [ 46%] [32mBuilding CXX object CMakeFiles/test_load_joint_trajectory_controller.dir/test/test_load_joint_trajectory_controller.cpp.o[0m
+[15.783s] [ 53%] [32m[1mLinking CXX shared library libjoint_trajectory_controller.so[0m
+[16.599s] [ 53%] Built target joint_trajectory_controller
+[16.616s] [35m[1mScanning dependencies of target test_trajectory[0m
+[16.623s] [35m[1mScanning dependencies of target test_trajectory_controller[0m
+[16.625s] [35m[1mScanning dependencies of target test_trajectory_actions[0m
+[16.667s] [ 60%] [32mBuilding CXX object CMakeFiles/test_trajectory.dir/test/test_trajectory.cpp.o[0m
+[16.684s] [ 66%] [32mBuilding CXX object CMakeFiles/test_trajectory_controller.dir/test/test_trajectory_controller.cpp.o[0m
+[16.701s] [ 73%] [32mBuilding CXX object CMakeFiles/test_trajectory_actions.dir/test/test_trajectory_actions.cpp.o[0m
+[17.040s] [ 80%] [32m[1mLinking CXX executable test_load_joint_trajectory_controller[0m
+[17.589s] [ 86%] [32m[1mLinking CXX executable test_trajectory[0m
+[18.386s] [ 86%] Built target test_trajectory
+[18.488s] [ 86%] Built target test_load_joint_trajectory_controller
+[21.945s] [ 93%] [32m[1mLinking CXX executable test_trajectory_actions[0m
+[22.408s] [ 93%] Built target test_trajectory_actions
+[22.761s] [100%] [32m[1mLinking CXX executable test_trajectory_controller[0m
+[23.213s] [100%] Built target test_trajectory_controller

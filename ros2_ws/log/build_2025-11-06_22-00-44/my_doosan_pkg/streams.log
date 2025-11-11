@@ -1,0 +1,82 @@
+[0.565s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build
+[0.666s] running develop
+[0.718s] Removing /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages/my-doosan-pkg.egg-link (link to .)
+[0.730s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg' returned '0': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build
+[0.732s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/robotic_arm_environment/my_doosan_pkg': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_doosan_pkg build --build-base /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build install --record /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/install.log --single-version-externally-managed install_data --force
+[0.825s] running egg_info
+[0.825s] writing ../../../build/my_doosan_pkg/my_doosan_pkg.egg-info/PKG-INFO
+[0.825s] writing dependency_links to ../../../build/my_doosan_pkg/my_doosan_pkg.egg-info/dependency_links.txt
+[0.826s] writing entry points to ../../../build/my_doosan_pkg/my_doosan_pkg.egg-info/entry_points.txt
+[0.826s] writing requirements to ../../../build/my_doosan_pkg/my_doosan_pkg.egg-info/requires.txt
+[0.826s] writing top-level names to ../../../build/my_doosan_pkg/my_doosan_pkg.egg-info/top_level.txt
+[0.842s] reading manifest file '../../../build/my_doosan_pkg/my_doosan_pkg.egg-info/SOURCES.txt'
+[0.842s] writing manifest file '../../../build/my_doosan_pkg/my_doosan_pkg.egg-info/SOURCES.txt'
+[0.843s] running build
+[0.843s] running build_py
+[0.843s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build
+[0.843s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build/lib
+[0.843s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build/lib/my_doosan_pkg
+[0.843s] copying my_doosan_pkg/__init__.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build/lib/my_doosan_pkg
+[0.843s] copying my_doosan_pkg/joint_points_topic.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build/lib/my_doosan_pkg
+[0.843s] copying my_doosan_pkg/joint_points_act_service.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build/lib/my_doosan_pkg
+[0.843s] running install
+[0.844s] running install_lib
+[0.844s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages/my_doosan_pkg
+[0.844s] copying /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build/lib/my_doosan_pkg/__init__.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages/my_doosan_pkg
+[0.845s] copying /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build/lib/my_doosan_pkg/joint_points_topic.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages/my_doosan_pkg
+[0.845s] copying /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build/lib/my_doosan_pkg/joint_points_act_service.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages/my_doosan_pkg
+[0.845s] byte-compiling /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages/my_doosan_pkg/__init__.py to __init__.cpython-38.pyc
+[0.845s] byte-compiling /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages/my_doosan_pkg/joint_points_topic.py to joint_points_topic.cpython-38.pyc
+[0.846s] byte-compiling /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages/my_doosan_pkg/joint_points_act_service.py to joint_points_act_service.cpython-38.pyc
+[0.846s] running install_data
+[0.846s] copying resource/my_doosan_pkg -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/ament_index/resource_index/packages
+[0.847s] copying package.xml -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg
+[0.847s] copying launch/my_doosan_gazebo.launch.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/launch
+[0.848s] copying launch/my_doosan_gazebo_controller.launch.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/launch
+[0.848s] copying launch/my_doosan_controller.launch.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/launch
+[0.849s] copying launch/my_doosan_rviz.launch.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/launch
+[0.849s] copying rviz/view_config.rviz -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/rviz
+[0.850s] copying config/simple_controller_backup.yaml -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/config
+[0.850s] copying config/simple_controller.yaml -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/config
+[0.851s] copying worlds/my_empty_world.world -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/worlds
+[0.852s] copying description/urdf/m1013.white.urdf -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/urdf
+[0.852s] copying description/urdf/a0912.blue.urdf -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/urdf
+[0.853s] copying description/xacro/macro.gazebo_config_control.xacro -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/xacro
+[0.854s] copying description/xacro/a0912.urdf.xacro -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/xacro
+[0.854s] copying description/xacro/m1013.urdf.xacro -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/xacro
+[0.855s] copying description/xacro/macro.m1013.white.xacro -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/xacro
+[0.855s] copying description/xacro/macro.transmission.xacro -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/xacro
+[0.856s] copying description/xacro/macro.a0912.blue.xacro -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/xacro
+[0.857s] copying description/xacro/macro.internal_config.xacro -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/xacro
+[0.857s] copying description/xacro/macro.bumper_config.xacro -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/xacro
+[0.858s] copying description/meshes/a0912_blue/A0912_5_1.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.861s] copying description/meshes/a0912_blue/A0912_3_1.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.863s] copying description/meshes/a0912_blue/A0912_1_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.864s] copying description/meshes/a0912_blue/A0912_2_2.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.865s] copying description/meshes/a0912_blue/A0912_2_1.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.868s] copying description/meshes/a0912_blue/A0912_2_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.870s] copying description/meshes/a0912_blue/A0912_4_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.871s] copying description/meshes/a0912_blue/A0912_4_1.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.873s] copying description/meshes/a0912_blue/A0912_1_2.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.874s] copying description/meshes/a0912_blue/A0912_0_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.875s] copying description/meshes/a0912_blue/A0912_3_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.876s] copying description/meshes/a0912_blue/A0912_5_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.877s] copying description/meshes/a0912_blue/A0912_1_1.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.879s] copying description/meshes/a0912_blue/A0912_6_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/a0912_blue
+[0.880s] copying description/meshes/m1013_white/MF1013_0_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/m1013_white
+[0.882s] copying description/meshes/m1013_white/MF1013_6_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/m1013_white
+[0.883s] copying description/meshes/m1013_white/MF1013_2_2.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/m1013_white
+[0.884s] copying description/meshes/m1013_white/MF1013_2_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/m1013_white
+[0.886s] copying description/meshes/m1013_white/MF1013_2_1.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/m1013_white
+[0.890s] copying description/meshes/m1013_white/MF1013_4_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/m1013_white
+[0.891s] copying description/meshes/m1013_white/MF1013_4_1.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/m1013_white
+[0.892s] copying description/meshes/m1013_white/MF1013_5_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/m1013_white
+[0.894s] copying description/meshes/m1013_white/MF1013_1_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/m1013_white
+[0.895s] copying description/meshes/m1013_white/MF1013_3_0.dae -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/share/my_doosan_pkg/description/meshes/m1013_white
+[0.897s] running install_egg_info
+[0.898s] Copying ../../../build/my_doosan_pkg/my_doosan_pkg.egg-info to /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages/my_doosan_pkg-0.0.0-py3.8.egg-info
+[0.899s] running install_scripts
+[0.908s] Installing trajectory_points_act_server script to /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/my_doosan_pkg
+[0.908s] Installing trajectory_points_topic script to /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/my_doosan_pkg
+[0.908s] writing list of installed files to '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/install.log'
+[0.918s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/robotic_arm_environment/my_doosan_pkg' returned '0': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_doosan_pkg build --build-base /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/build install --record /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_doosan_pkg/install.log --single-version-externally-managed install_data --force

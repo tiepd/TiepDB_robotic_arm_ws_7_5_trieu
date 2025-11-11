@@ -1,0 +1,123 @@
+[1.925s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/gazebo_ros2_control': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/gazebo_ros2_control/gazebo_ros2_control -DCMAKE_INSTALL_PREFIX=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/gazebo_ros2_control
+[2.881s] -- The C compiler identification is GNU 9.4.0
+[5.110s] -- The CXX compiler identification is GNU 9.4.0
+[7.927s] -- Check for working C compiler: /usr/bin/cc
+[8.588s] -- Check for working C compiler: /usr/bin/cc -- works
+[8.588s] -- Detecting C compiler ABI info
+[8.793s] -- Detecting C compiler ABI info - done
+[8.795s] -- Detecting C compile features
+[8.801s] -- Detecting C compile features - done
+[8.801s] -- Check for working CXX compiler: /usr/bin/c++
+[8.993s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[8.993s] -- Detecting CXX compiler ABI info
+[9.203s] -- Detecting CXX compiler ABI info - done
+[9.210s] -- Detecting CXX compile features
+[9.210s] -- Detecting CXX compile features - done
+[9.212s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[9.232s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[9.232s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[9.388s] -- Found angles: 1.12.6 (/opt/ros/foxy/share/angles/cmake)
+[9.389s] -- Found controller_manager: 0.11.0 (/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/cmake)
+[9.618s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[9.623s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[11.378s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[12.525s] -- Found FastRTPS: /opt/ros/foxy/include  
+[14.463s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[15.671s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[15.671s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[15.672s] -- Looking for pthread.h
+[15.785s] -- Looking for pthread.h - found
+[15.785s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[15.890s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[15.890s] -- Looking for pthread_create in pthreads
+[15.993s] -- Looking for pthread_create in pthreads - not found
+[15.993s] -- Looking for pthread_create in pthread
+[16.104s] -- Looking for pthread_create in pthread - found
+[16.105s] -- Found Threads: TRUE  
+[16.264s] -- Found gazebo_dev: 3.5.3 (/opt/ros/foxy/share/gazebo_dev/cmake)
+[16.268s] -- Found PkgConfig: /usr/bin/pkg-config (found version "0.29.1") 
+[16.269s] -- Checking for module 'bullet>=2.82'
+[16.280s] --   Found bullet, version 2.88
+[17.458s] -- Found ccd: /usr/include (found suitable version "2.0", minimum required is "2.0") 
+[17.573s] -- Found fcl: /opt/ros/noetic/include (found suitable version "0.6.1", minimum required is "0.3.2") 
+[17.688s] -- Found assimp: /usr/include (found version "5.0.0") 
+[17.701s] -- Found DART: /usr/include (Required is at least version "6.6") found components: dart 
+[17.718s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found suitable version "1.71.0", minimum required is "1.40.0") found components: thread system filesystem program_options regex iostreams date_time 
+[18.094s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found version "3.6.1") 
+[18.097s] -- Looking for ignition-math6 -- found version 6.15.1
+[18.101s] -- Searching for dependencies of ignition-math6
+[18.102s] -- Looking for OGRE...
+[18.102s] -- OGRE_PREFIX_WATCH changed.
+[18.105s] -- Checking for module 'OGRE'
+[18.115s] --   Found OGRE, version 1.9.0
+[18.215s] -- Found Ogre Ghadamon (1.9.0)
+[18.935s] -- Found OGRE: optimized;/usr/lib/x86_64-linux-gnu/libOgreMain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreMain.so
+[18.941s] -- Looking for OGRE_Paging...
+[19.341s] -- Found OGRE_Paging: optimized;/usr/lib/x86_64-linux-gnu/libOgrePaging.so;debug;/usr/lib/x86_64-linux-gnu/libOgrePaging.so
+[19.342s] -- Looking for OGRE_Terrain...
+[19.704s] -- Found OGRE_Terrain: optimized;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so;debug;/usr/lib/x86_64-linux-gnu/libOgreTerrain.so
+[19.704s] -- Looking for OGRE_Property...
+[20.085s] -- Found OGRE_Property: optimized;/usr/lib/x86_64-linux-gnu/libOgreProperty.so;debug;/usr/lib/x86_64-linux-gnu/libOgreProperty.so
+[20.085s] -- Looking for OGRE_RTShaderSystem...
+[20.460s] -- Found OGRE_RTShaderSystem: optimized;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so;debug;/usr/lib/x86_64-linux-gnu/libOgreRTShaderSystem.so
+[20.460s] -- Looking for OGRE_Volume...
+[20.830s] -- Found OGRE_Volume: optimized;/usr/lib/x86_64-linux-gnu/libOgreVolume.so;debug;/usr/lib/x86_64-linux-gnu/libOgreVolume.so
+[20.830s] -- Looking for OGRE_Overlay...
+[21.199s] -- Found OGRE_Overlay: optimized;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so;debug;/usr/lib/x86_64-linux-gnu/libOgreOverlay.so
+[41.237s] -- Looking for ignition-math6 -- found version 6.15.1
+[41.238s] -- Looking for ignition-transport8 -- found version 8.5.0
+[41.238s] -- Searching for dependencies of ignition-transport8
+[42.986s] -- Config-file not installed for ZeroMQ -- checking for pkg-config
+[42.989s] -- Checking for module 'libzmq >= 4'
+[42.999s] --   Found libzmq , version 4.3.2
+[43.099s] -- Found ZeroMQ: TRUE (Required is at least version "4") 
+[43.136s] -- Checking for module 'uuid'
+[43.146s] --   Found uuid, version 2.34.0
+[43.246s] -- Found UUID: TRUE  
+[43.247s] -- Looking for ignition-msgs5 -- found version 5.11.0
+[43.248s] -- Searching for dependencies of ignition-msgs5
+[44.176s] -- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so;-lpthread (found suitable version "3.6.1", minimum required is "3") 
+[44.177s] -- Looking for ignition-math6 -- found version 6.15.1
+[44.180s] -- Checking for module 'tinyxml2'
+[44.191s] --   Found tinyxml2, version 6.2.0
+[44.289s] -- Looking for ignition-msgs5 -- found version 5.11.0
+[44.290s] -- Looking for ignition-common3 -- found version 3.17.0
+[44.290s] -- Searching for dependencies of ignition-common3
+[44.331s] -- Looking for dlfcn.h - found
+[44.365s] -- Looking for libdl - found
+[44.366s] -- Found DL: TRUE  
+[44.461s] -- Searching for <ignition-common3> component [graphics]
+[44.463s] -- Looking for ignition-common3-graphics -- found version 3.17.0
+[44.463s] -- Searching for dependencies of ignition-common3-graphics
+[44.463s] -- Looking for ignition-math6 -- found version 6.15.1
+[44.465s] -- Looking for ignition-fuel_tools4 -- found version 4.9.1
+[44.465s] -- Searching for dependencies of ignition-fuel_tools4
+[44.725s] -- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.68.0")  
+[44.730s] -- Checking for module 'jsoncpp'
+[44.741s] --   Found jsoncpp, version 1.7.4
+[44.962s] -- Found JSONCPP: TRUE  
+[44.965s] -- Checking for module 'libzip'
+[44.976s] --   Found libzip, version 1.5.1
+[45.080s] -- Found ZIP: TRUE  
+[45.080s] -- Looking for ignition-common3 -- found version 3.17.0
+[45.080s] -- Looking for ignition-math6 -- found version 6.15.1
+[45.081s] -- Looking for ignition-msgs5 -- found version 5.11.0
+[45.082s] -- Gazebo version: 11.15
+[45.083s] -- Found gazebo_ros: 3.5.3 (/opt/ros/foxy/share/gazebo_ros/cmake)
+[45.087s] -- Found yaml_cpp_vendor: 7.0.3 (/opt/ros/foxy/share/yaml_cpp_vendor/cmake)
+[45.088s] -- Setting yaml-cpp_DIR to: '/opt/ros/foxy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/lib/cmake/yaml-cpp'
+[45.180s] -- Found ament_cmake_gtest: 0.9.12 (/opt/ros/foxy/share/ament_cmake_gtest/cmake)
+[45.180s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[45.221s] -- Added test 'copyright' to check source files copyright and LICENSE
+[45.222s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[45.222s] -- Configured cppcheck include dirs: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/gazebo_ros2_control/gazebo_ros2_control/include
+[45.222s] -- Configured cppcheck exclude dirs and/or files: 
+[45.223s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[45.223s] -- Configured cpplint exclude dirs and/or files: 
+[45.223s] -- Added test 'lint_cmake' to check CMake code style
+[45.224s] -- Added test 'uncrustify' to check C / C++ code style
+[45.224s] -- Configured uncrustify additional arguments: 
+[45.224s] -- Added test 'xmllint' to check XML markup files
+[45.227s] -- Configuring done
+[45.257s] -- Generating done
+[45.269s] -- Build files have been written to: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/gazebo_ros2_control

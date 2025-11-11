@@ -1,0 +1,8 @@
+[console_scripts]
+data_collection = my_environment_pkg.collection_data:main
+main_rl_environment = my_environment_pkg.main_rl_environment:main
+pick_and_place = my_environment_pkg.pick_and_place:main
+plot_metrics = my_environment_pkg.plot_metrics:main
+run_Norl_environment = my_environment_pkg.run_Norl_environment:main
+run_environment = my_environment_pkg.run_environment:main
+

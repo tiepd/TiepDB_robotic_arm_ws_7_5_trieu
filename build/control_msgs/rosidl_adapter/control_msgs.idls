@@ -1,0 +1,15 @@
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:msg/DynamicJointState.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:msg/GripperCommand.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:msg/InterfaceValue.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:msg/JointControllerState.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:msg/JointJog.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:msg/JointTolerance.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:msg/JointTrajectoryControllerState.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:msg/PidState.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:srv/QueryCalibrationState.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:srv/QueryTrajectoryState.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:action/FollowJointTrajectory.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:action/GripperCommand.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:action/JointTrajectory.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:action/PointHead.idl
+/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/control_msgs/rosidl_adapter/control_msgs:action/SingleJointPosition.idl

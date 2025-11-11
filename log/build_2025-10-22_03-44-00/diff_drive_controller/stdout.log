@@ -1,0 +1,38 @@
+[ 20%] Built target gmock
+[ 33%] Built target gmock_main
+[ 60%] Built target diff_drive_controller
+[ 73%] Built target test_accumulator
+[ 86%] Built target test_load_diff_drive_controller
+[100%] Built target test_diff_drive_controller
+-- Install configuration: ""
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/diff_drive_plugin.xml
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/include
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/include/diff_drive_controller
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/include/diff_drive_controller/visibility_control.h
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/include/diff_drive_controller/rolling_mean_accumulator.hpp
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/include/diff_drive_controller/odometry.hpp
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/include/diff_drive_controller/diff_drive_controller.hpp
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/include/diff_drive_controller/speed_limiter.hpp
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/lib/libdiff_drive_controller.so
+-- Set runtime path of "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/lib/libdiff_drive_controller.so" to ""
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/environment/library_path.sh
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/environment/library_path.dsv
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/ament_index/resource_index/package_run_dependencies/diff_drive_controller
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/ament_index/resource_index/parent_prefix_path/diff_drive_controller
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/environment/ament_prefix_path.sh
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/environment/ament_prefix_path.dsv
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/environment/path.sh
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/environment/path.dsv
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/local_setup.bash
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/local_setup.sh
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/local_setup.zsh
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/local_setup.dsv
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/package.dsv
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/ament_index/resource_index/packages/diff_drive_controller
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/ament_index/resource_index/controller_interface__pluginlib__plugin/diff_drive_controller
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/cmake/ament_cmake_export_libraries-extras.cmake
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/cmake/diff_drive_controllerConfig.cmake
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/cmake/diff_drive_controllerConfig-version.cmake
+-- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/diff_drive_controller/share/diff_drive_controller/package.xml

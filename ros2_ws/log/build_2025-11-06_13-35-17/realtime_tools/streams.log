@@ -1,0 +1,49 @@
+[0.085s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/realtime_tools': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/ros2controlcli:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_doosan_pkg:/opt/ros/foxy PS1=(rosrl) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ /usr/bin/cmake /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/realtime_tools -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/realtime_tools
+[0.501s] -- The C compiler identification is GNU 9.4.0
+[1.109s] -- The CXX compiler identification is GNU 9.4.0
+[1.460s] -- Check for working C compiler: /usr/bin/cc
+[1.788s] -- Check for working C compiler: /usr/bin/cc -- works
+[1.788s] -- Detecting C compiler ABI info
+[2.140s] -- Detecting C compiler ABI info - done
+[2.146s] -- Detecting C compile features
+[2.146s] -- Detecting C compile features - done
+[2.147s] -- Check for working CXX compiler: /usr/bin/c++
+[2.463s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[2.463s] -- Detecting CXX compiler ABI info
+[2.758s] -- Detecting CXX compiler ABI info - done
+[2.764s] -- Detecting CXX compile features
+[2.764s] -- Detecting CXX compile features - done
+[2.764s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[2.788s] -- Found PythonInterp: /home/tiepdb/venvs/rosrl/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[2.789s] -- Using PYTHON_EXECUTABLE: /home/tiepdb/venvs/rosrl/bin/python3
+[2.865s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[2.883s] -- Found rclcpp: 2.4.3 (/opt/ros/foxy/share/rclcpp/cmake)
+[3.338s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[3.342s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[4.970s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[7.327s] -- Found FastRTPS: /opt/ros/foxy/include  
+[12.196s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[12.226s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[12.228s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[12.228s] -- Looking for pthread.h
+[12.531s] -- Looking for pthread.h - found
+[12.531s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[12.767s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[12.767s] -- Looking for pthread_create in pthreads
+[13.030s] -- Looking for pthread_create in pthreads - not found
+[13.030s] -- Looking for pthread_create in pthread
+[13.361s] -- Looking for pthread_create in pthread - found
+[13.366s] -- Found Threads: TRUE  
+[13.451s] -- Found rclcpp_action: 2.4.3 (/opt/ros/foxy/share/rclcpp_action/cmake)
+[13.497s] -- Found ament_cmake_cppcheck: 0.9.8 (/opt/ros/foxy/share/ament_cmake_cppcheck/cmake)
+[13.498s] -- Found ament_cmake_cpplint: 0.9.8 (/opt/ros/foxy/share/ament_cmake_cpplint/cmake)
+[13.499s] -- Found ament_cmake_lint_cmake: 0.9.8 (/opt/ros/foxy/share/ament_cmake_lint_cmake/cmake)
+[13.499s] -- Found ament_cmake_uncrustify: 0.9.8 (/opt/ros/foxy/share/ament_cmake_uncrustify/cmake)
+[13.503s] -- Found ament_cmake_gmock: 0.9.12 (/opt/ros/foxy/share/ament_cmake_gmock/cmake)
+[13.503s] -- Found test_msgs: 1.0.0 (/opt/ros/foxy/share/test_msgs/cmake)
+[13.537s] -- Found gmock sources under '/opt/ros/foxy/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[13.540s] -- Found ament_cmake_gtest: 0.9.12 (/opt/ros/foxy/share/ament_cmake_gtest/cmake)
+[13.540s] -- Found gtest sources under '/opt/ros/foxy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[13.604s] -- Configuring done
+[13.666s] -- Generating done
+[13.707s] -- Build files have been written to: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/realtime_tools

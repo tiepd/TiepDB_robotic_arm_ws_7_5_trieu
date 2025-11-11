@@ -1,0 +1,160 @@
+[0.404s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_manager': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/ros2_control/controller_manager -DCMAKE_INSTALL_PREFIX=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager
+[0.560s] -- The C compiler identification is GNU 9.4.0
+[0.765s] -- The CXX compiler identification is GNU 9.4.0
+[0.872s] -- Check for working C compiler: /usr/bin/cc
+[0.980s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.980s] -- Detecting C compiler ABI info
+[1.097s] -- Detecting C compiler ABI info - done
+[1.102s] -- Detecting C compile features
+[1.102s] -- Detecting C compile features - done
+[1.103s] -- Check for working CXX compiler: /usr/bin/c++
+[1.220s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.220s] -- Detecting CXX compiler ABI info
+[1.335s] -- Detecting CXX compiler ABI info - done
+[1.340s] -- Detecting CXX compile features
+[1.340s] -- Detecting CXX compile features - done
+[1.341s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.354s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.354s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.456s] -- Found ament_index_cpp: 1.1.0 (/opt/ros/foxy/share/ament_index_cpp/cmake)
+[1.457s] -- Found controller_interface: 0.11.0 (/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/cmake)
+[1.599s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.602s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[2.573s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[3.615s] -- Found FastRTPS: /opt/ros/foxy/include  
+[5.420s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.595s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[6.596s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[6.596s] -- Looking for pthread.h
+[6.706s] -- Looking for pthread.h - found
+[6.707s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[6.821s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[6.821s] -- Looking for pthread_create in pthreads
+[6.923s] -- Looking for pthread_create in pthreads - not found
+[6.923s] -- Looking for pthread_create in pthread
+[7.032s] -- Looking for pthread_create in pthread - found
+[7.033s] -- Found Threads: TRUE  
+[7.158s] -- Found controller_manager_msgs: 0.11.0 (/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/share/controller_manager_msgs/cmake)
+[7.207s] -- Found ament_cmake_gmock: 0.9.12 (/opt/ros/foxy/share/ament_cmake_gmock/cmake)
+[7.208s] -- Found ament_cmake_gtest: 0.9.12 (/opt/ros/foxy/share/ament_cmake_gtest/cmake)
+[7.208s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[7.209s] -- Found ros2_control_test_assets: 0.11.0 (/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets/share/ros2_control_test_assets/cmake)
+[7.246s] -- Found gmock sources under '/opt/ros/foxy/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[7.252s] -- Found gtest sources under '/opt/ros/foxy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[7.271s] -- Added test 'copyright' to check source files copyright and LICENSE
+[7.272s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[7.272s] -- Configured cppcheck include dirs: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/ros2_control/controller_manager/include
+[7.272s] -- Configured cppcheck exclude dirs and/or files: 
+[7.273s] -- Added test 'flake8' to check Python code syntax and style conventions
+[7.273s] -- Added test 'lint_cmake' to check CMake code style
+[7.273s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[7.274s] -- Added test 'xmllint' to check XML markup files
+[7.277s] -- Configuring done
+[7.347s] -- Generating done
+[7.366s] -- Build files have been written to: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_manager
+[7.372s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_manager' returned '0': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/ros2_control/controller_manager -DCMAKE_INSTALL_PREFIX=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager
+[7.374s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_manager': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_manager -- -j8 -l8
+[7.399s] [35m[1mScanning dependencies of target gmock_main[0m
+[7.399s] [35m[1mScanning dependencies of target gmock[0m
+[7.399s] [35m[1mScanning dependencies of target controller_manager[0m
+[7.408s] [  4%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[7.410s] [  8%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/opt/ros/foxy/src/gtest_vendor/src/gtest-all.cc.o[0m
+[7.410s] [ 12%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[7.419s] [ 16%] [32mBuilding CXX object CMakeFiles/controller_manager.dir/src/controller_manager.cpp.o[0m
+[7.789s] [ 20%] [32m[1mLinking CXX static library libgmock_main.a[0m
+[7.808s] [ 20%] Built target gmock_main
+[8.871s] [ 24%] [32m[1mLinking CXX static library libgmock.a[0m
+[8.904s] [ 24%] Built target gmock
+[11.555s] [ 28%] [32m[1mLinking CXX shared library libcontroller_manager.so[0m
+[11.863s] [ 28%] Built target controller_manager
+[11.874s] [35m[1mScanning dependencies of target test_controller_with_interfaces[0m
+[11.874s] [35m[1mScanning dependencies of target test_controller[0m
+[11.874s] [35m[1mScanning dependencies of target ros2_control_node[0m
+[11.874s] [35m[1mScanning dependencies of target test_controller_failed_init[0m
+[11.889s] [ 32%] [32mBuilding CXX object CMakeFiles/ros2_control_node.dir/src/ros2_control_node.cpp.o[0m
+[11.890s] [ 44%] [32mBuilding CXX object CMakeFiles/test_controller_failed_init.dir/test/test_controller_failed_init/test_controller_failed_init.cpp.o[0m
+[11.890s] [ 44%] [32mBuilding CXX object CMakeFiles/test_controller.dir/test/test_controller/test_controller.cpp.o[0m
+[11.890s] [ 44%] [32mBuilding CXX object CMakeFiles/test_controller_with_interfaces.dir/test/test_controller_with_interfaces/test_controller_with_interfaces.cpp.o[0m
+[13.282s] [ 48%] [32m[1mLinking CXX shared library libtest_controller_failed_init.so[0m
+[13.297s] [ 52%] [32m[1mLinking CXX shared library libtest_controller_with_interfaces.so[0m
+[13.313s] [ 56%] [32m[1mLinking CXX shared library libtest_controller.so[0m
+[13.346s] [ 60%] [32m[1mLinking CXX executable ros2_control_node[0m
+[13.426s] [ 60%] Built target test_controller_failed_init
+[13.438s] [ 60%] Built target test_controller_with_interfaces
+[13.445s] [35m[1mScanning dependencies of target test_release_interfaces[0m
+[13.461s] [ 60%] Built target test_controller
+[13.468s] [35m[1mScanning dependencies of target test_controller_manager[0m
+[13.468s] [35m[1mScanning dependencies of target test_load_controller[0m
+[13.468s] [35m[1mScanning dependencies of target test_spawner_unspawner[0m
+[13.468s] [35m[1mScanning dependencies of target test_controller_manager_srvs[0m
+[13.469s] [ 64%] [32mBuilding CXX object CMakeFiles/test_release_interfaces.dir/test/test_release_interfaces.cpp.o[0m
+[13.493s] [ 68%] [32mBuilding CXX object CMakeFiles/test_controller_manager.dir/test/test_controller_manager.cpp.o[0m
+[13.493s] [ 72%] [32mBuilding CXX object CMakeFiles/test_load_controller.dir/test/test_load_controller.cpp.o[0m
+[13.493s] [ 76%] [32mBuilding CXX object CMakeFiles/test_spawner_unspawner.dir/test/test_spawner_unspawner.cpp.o[0m
+[13.494s] [ 80%] [32mBuilding CXX object CMakeFiles/test_controller_manager_srvs.dir/test/test_controller_manager_srvs.cpp.o[0m
+[13.583s] [ 80%] Built target ros2_control_node
+[15.464s] [ 84%] [32m[1mLinking CXX executable test_release_interfaces[0m
+[15.530s] [ 88%] [32m[1mLinking CXX executable test_spawner_unspawner[0m
+[15.617s] [ 92%] [32m[1mLinking CXX executable test_controller_manager[0m
+[15.802s] [ 92%] Built target test_release_interfaces
+[15.865s] [ 92%] Built target test_spawner_unspawner
+[15.948s] [ 92%] Built target test_controller_manager
+[16.188s] [ 96%] [32m[1mLinking CXX executable test_load_controller[0m
+[16.515s] [ 96%] Built target test_load_controller
+[17.836s] [100%] [32m[1mLinking CXX executable test_controller_manager_srvs[0m
+[18.254s] [100%] Built target test_controller_manager_srvs
+[18.261s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_manager' returned '0': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_manager -- -j8 -l8
+[18.263s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_manager': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_manager
+[18.267s] -- Install configuration: ""
+[18.267s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/libcontroller_manager.so
+[18.270s] -- Set runtime path of "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/libcontroller_manager.so" to ""
+[18.270s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/controller_manager/ros2_control_node
+[18.270s] -- Set runtime path of "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/controller_manager/ros2_control_node" to ""
+[18.270s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/include
+[18.271s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/include/controller_manager
+[18.271s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/include/controller_manager/visibility_control.h
+[18.271s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/include/controller_manager/controller_spec.hpp
+[18.271s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/include/controller_manager/controller_manager.hpp
+[18.271s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/controller_manager/spawner.py
+[18.271s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/controller_manager/unspawner.py
+[18.271s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/test/test_controller/test_controller.xml
+[18.271s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/libtest_controller.so
+[18.272s] -- Set runtime path of "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/libtest_controller.so" to ""
+[18.272s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/test/test_controller_failed_init/test_controller_failed_init.xml
+[18.272s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/libtest_controller_failed_init.so
+[18.272s] -- Set runtime path of "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/libtest_controller_failed_init.so" to ""
+[18.272s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/test/test_controller_with_interfaces/test_controller_with_interfaces.xml
+[18.272s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/libtest_controller_with_interfaces.so
+[18.272s] -- Set runtime path of "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/libtest_controller_with_interfaces.so" to ""
+[18.273s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/environment/pythonpath.sh
+[18.273s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/environment/pythonpath.dsv
+[18.273s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages/controller_manager
+[18.273s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages/controller_manager/__init__.py
+[18.273s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages/controller_manager/launch_utils.py
+[18.273s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages/controller_manager/controller_manager_services.py
+[18.290s] Listing '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages/controller_manager'...
+[18.290s] Compiling '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages/controller_manager/__init__.py'...
+[18.290s] Compiling '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages/controller_manager/controller_manager_services.py'...
+[18.290s] Compiling '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/lib/python3.8/site-packages/controller_manager/launch_utils.py'...
+[18.292s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/environment/library_path.sh
+[18.292s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/environment/library_path.dsv
+[18.292s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/ament_index/resource_index/package_run_dependencies/controller_manager
+[18.292s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/ament_index/resource_index/parent_prefix_path/controller_manager
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/environment/ament_prefix_path.sh
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/environment/ament_prefix_path.dsv
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/environment/path.sh
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/environment/path.dsv
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/local_setup.bash
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/local_setup.sh
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/local_setup.zsh
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/local_setup.dsv
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/package.dsv
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/ament_index/resource_index/packages/controller_manager
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/ament_index/resource_index/controller_interface__pluginlib__plugin/controller_manager
+[18.293s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/cmake/ament_cmake_export_libraries-extras.cmake
+[18.294s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/cmake/ament_cmake_export_include_directories-extras.cmake
+[18.294s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/cmake/ament_cmake_export_dependencies-extras.cmake
+[18.294s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/cmake/controller_managerConfig.cmake
+[18.294s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/cmake/controller_managerConfig-version.cmake
+[18.294s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager/share/controller_manager/package.xml
+[18.296s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_manager' returned '0': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_manager_msgs/lib/python3.8/site-packages:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_manager

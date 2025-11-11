@@ -1,0 +1,46 @@
+[0.558s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build
+[0.658s] running develop
+[0.709s] Removing /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages/my-sphere-pkg.egg-link (link to .)
+[0.719s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg' returned '0': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build
+[0.721s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/robotic_arm_environment/my_sphere_pkg': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_sphere_pkg build --build-base /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build install --record /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/install.log --single-version-externally-managed install_data --force
+[0.815s] running egg_info
+[0.815s] writing ../../../build/my_sphere_pkg/my_sphere_pkg.egg-info/PKG-INFO
+[0.815s] writing dependency_links to ../../../build/my_sphere_pkg/my_sphere_pkg.egg-info/dependency_links.txt
+[0.816s] writing entry points to ../../../build/my_sphere_pkg/my_sphere_pkg.egg-info/entry_points.txt
+[0.816s] writing requirements to ../../../build/my_sphere_pkg/my_sphere_pkg.egg-info/requires.txt
+[0.816s] writing top-level names to ../../../build/my_sphere_pkg/my_sphere_pkg.egg-info/top_level.txt
+[0.831s] reading manifest file '../../../build/my_sphere_pkg/my_sphere_pkg.egg-info/SOURCES.txt'
+[0.832s] writing manifest file '../../../build/my_sphere_pkg/my_sphere_pkg.egg-info/SOURCES.txt'
+[0.832s] running build
+[0.832s] running build_py
+[0.832s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build
+[0.832s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build/lib
+[0.832s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build/lib/my_sphere_pkg
+[0.832s] copying my_sphere_pkg/__init__.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build/lib/my_sphere_pkg
+[0.832s] copying my_sphere_pkg/client_node.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build/lib/my_sphere_pkg
+[0.832s] copying my_sphere_pkg/coordinate_node.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build/lib/my_sphere_pkg
+[0.833s] running install
+[0.833s] running install_lib
+[0.834s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages/my_sphere_pkg
+[0.834s] copying /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build/lib/my_sphere_pkg/__init__.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages/my_sphere_pkg
+[0.834s] copying /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build/lib/my_sphere_pkg/client_node.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages/my_sphere_pkg
+[0.834s] copying /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build/lib/my_sphere_pkg/coordinate_node.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages/my_sphere_pkg
+[0.834s] byte-compiling /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages/my_sphere_pkg/__init__.py to __init__.cpython-38.pyc
+[0.835s] byte-compiling /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages/my_sphere_pkg/client_node.py to client_node.cpython-38.pyc
+[0.835s] byte-compiling /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages/my_sphere_pkg/coordinate_node.py to coordinate_node.cpython-38.pyc
+[0.835s] running install_data
+[0.836s] copying resource/my_sphere_pkg -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/share/ament_index/resource_index/packages
+[0.836s] copying package.xml -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/share/my_sphere_pkg
+[0.836s] copying launch/my_sphere.launch.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/share/my_sphere_pkg/launch
+[0.837s] copying worlds/my_empty_world.world -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/share/my_sphere_pkg/worlds
+[0.838s] copying rviz/my_rviz_conf.rviz -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/share/my_sphere_pkg/rviz
+[0.839s] copying models/sdf/sphere_goal/model.config -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/share/my_sphere_pkg/models/sdf/sphere_goal
+[0.839s] copying models/sdf/sphere_goal/model.sdf -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/share/my_sphere_pkg/models/sdf/sphere_goal
+[0.840s] copying models/urdf/sphere.urdf -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/share/my_sphere_pkg/models/urdf
+[0.840s] running install_egg_info
+[0.841s] Copying ../../../build/my_sphere_pkg/my_sphere_pkg.egg-info to /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages/my_sphere_pkg-0.0.0-py3.8.egg-info
+[0.842s] running install_scripts
+[0.850s] Installing my_client_node script to /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/my_sphere_pkg
+[0.850s] Installing reader_mark_node script to /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/my_sphere_pkg
+[0.850s] writing list of installed files to '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/install.log'
+[0.860s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/robotic_arm_environment/my_sphere_pkg' returned '0': PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_sphere_pkg/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/my_sphere_pkg build --build-base /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/build install --record /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_sphere_pkg/install.log --single-version-externally-managed install_data --force

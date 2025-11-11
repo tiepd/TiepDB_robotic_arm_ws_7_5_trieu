@@ -1,0 +1,118 @@
+[0.239s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_interface': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/ros2_control/controller_interface -DCMAKE_INSTALL_PREFIX=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface
+[0.376s] -- The C compiler identification is GNU 9.4.0
+[0.593s] -- The CXX compiler identification is GNU 9.4.0
+[0.712s] -- Check for working C compiler: /usr/bin/cc
+[0.826s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.827s] -- Detecting C compiler ABI info
+[0.941s] -- Detecting C compiler ABI info - done
+[0.946s] -- Detecting C compile features
+[0.946s] -- Detecting C compile features - done
+[0.947s] -- Check for working CXX compiler: /usr/bin/c++
+[1.070s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[1.071s] -- Detecting CXX compiler ABI info
+[1.238s] -- Detecting CXX compiler ABI info - done
+[1.243s] -- Detecting CXX compile features
+[1.244s] -- Detecting CXX compile features - done
+[1.245s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[1.257s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[1.257s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.359s] -- Found hardware_interface: 0.11.0 (/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/share/hardware_interface/cmake)
+[1.489s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.492s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[2.164s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[2.657s] -- Found FastRTPS: /opt/ros/foxy/include  
+[3.447s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.114s] -- Found rclcpp_lifecycle: 2.4.3 (/opt/ros/foxy/share/rclcpp_lifecycle/cmake)
+[4.137s] -- Found rmw_implementation_cmake: 1.0.4 (/opt/ros/foxy/share/rmw_implementation_cmake/cmake)
+[4.138s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[4.138s] -- Looking for pthread.h
+[4.284s] -- Looking for pthread.h - found
+[4.284s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[4.404s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+[4.404s] -- Looking for pthread_create in pthreads
+[4.534s] -- Looking for pthread_create in pthreads - not found
+[4.535s] -- Looking for pthread_create in pthread
+[4.651s] -- Looking for pthread_create in pthread - found
+[4.651s] -- Found Threads: TRUE  
+[4.739s] -- Found ament_cmake_gmock: 0.9.12 (/opt/ros/foxy/share/ament_cmake_gmock/cmake)
+[4.740s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[4.741s] -- Found sensor_msgs: 2.0.5 (/opt/ros/foxy/share/sensor_msgs/cmake)
+[4.813s] -- Found gmock sources under '/opt/ros/foxy/src/gmock_vendor': C++ tests using 'Google Mock' will be built
+[4.815s] -- Found ament_cmake_gtest: 0.9.12 (/opt/ros/foxy/share/ament_cmake_gtest/cmake)
+[4.816s] -- Found gtest sources under '/opt/ros/foxy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[4.836s] -- Added test 'copyright' to check source files copyright and LICENSE
+[4.836s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[4.837s] -- Configured cppcheck include dirs: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/ros2_control/controller_interface/include
+[4.837s] -- Configured cppcheck exclude dirs and/or files: 
+[4.837s] -- Added test 'lint_cmake' to check CMake code style
+[4.838s] -- Added test 'xmllint' to check XML markup files
+[4.841s] -- Configuring done
+[4.874s] -- Generating done
+[4.885s] -- Build files have been written to: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_interface
+[4.892s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_interface' returned '0': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/ros2_control/controller_interface -DCMAKE_INSTALL_PREFIX=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface
+[4.894s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_interface': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_interface -- -j8 -l8
+[4.920s] [35m[1mScanning dependencies of target gmock[0m
+[4.920s] [35m[1mScanning dependencies of target controller_interface[0m
+[4.920s] [35m[1mScanning dependencies of target gmock_main[0m
+[4.929s] [ 13%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/opt/ros/foxy/src/gtest_vendor/src/gtest-all.cc.o[0m
+[4.929s] [ 13%] [32mBuilding CXX object gmock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o[0m
+[4.929s] [ 20%] [32mBuilding CXX object gmock/CMakeFiles/gmock.dir/src/gmock-all.cc.o[0m
+[4.936s] [ 26%] [32mBuilding CXX object CMakeFiles/controller_interface.dir/src/controller_interface.cpp.o[0m
+[5.320s] [ 33%] [32m[1mLinking CXX static library libgmock_main.a[0m
+[5.340s] [ 33%] Built target gmock_main
+[5.764s] [ 40%] [32m[1mLinking CXX shared library libcontroller_interface.so[0m
+[5.948s] [ 40%] Built target controller_interface
+[6.400s] [ 46%] [32m[1mLinking CXX static library libgmock.a[0m
+[6.432s] [ 46%] Built target gmock
+[6.439s] [35m[1mScanning dependencies of target test_force_torque_sensor[0m
+[6.439s] [35m[1mScanning dependencies of target test_semantic_component_interface[0m
+[6.439s] [35m[1mScanning dependencies of target test_controller_with_options[0m
+[6.439s] [35m[1mScanning dependencies of target test_imu_sensor[0m
+[6.448s] [ 53%] [32mBuilding CXX object CMakeFiles/test_semantic_component_interface.dir/test/test_semantic_component_interface.cpp.o[0m
+[6.450s] [ 60%] [32mBuilding CXX object CMakeFiles/test_force_torque_sensor.dir/test/test_force_torque_sensor.cpp.o[0m
+[6.451s] [ 66%] [32mBuilding CXX object CMakeFiles/test_imu_sensor.dir/test/test_imu_sensor.cpp.o[0m
+[6.462s] [ 73%] [32mBuilding CXX object CMakeFiles/test_controller_with_options.dir/test/test_controller_with_options.cpp.o[0m
+[7.091s] [ 80%] [32m[1mLinking CXX executable test_semantic_component_interface[0m
+[7.097s] [ 86%] [32m[1mLinking CXX executable test_imu_sensor[0m
+[7.111s] [ 93%] [32m[1mLinking CXX executable test_force_torque_sensor[0m
+[7.280s] [ 93%] Built target test_semantic_component_interface
+[7.294s] [ 93%] Built target test_imu_sensor
+[7.309s] [ 93%] Built target test_force_torque_sensor
+[7.613s] [100%] [32m[1mLinking CXX executable test_controller_with_options[0m
+[7.829s] [100%] Built target test_controller_with_options
+[7.836s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_interface' returned '0': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_interface -- -j8 -l8
+[7.838s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_interface': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_interface
+[7.842s] -- Install configuration: ""
+[7.842s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/include
+[7.842s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/include/controller_interface
+[7.843s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/include/controller_interface/controller_state_names.hpp
+[7.843s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/include/controller_interface/visibility_control.h
+[7.843s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/include/controller_interface/helpers.hpp
+[7.843s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/include/controller_interface/controller_interface.hpp
+[7.843s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/include/semantic_components
+[7.843s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/include/semantic_components/force_torque_sensor.hpp
+[7.843s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/include/semantic_components/imu_sensor.hpp
+[7.843s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/include/semantic_components/semantic_component_interface.hpp
+[7.843s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib/libcontroller_interface.so
+[7.843s] -- Set runtime path of "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/lib/libcontroller_interface.so" to ""
+[7.844s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/environment/library_path.sh
+[7.844s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/environment/library_path.dsv
+[7.844s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/ament_index/resource_index/package_run_dependencies/controller_interface
+[7.844s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/ament_index/resource_index/parent_prefix_path/controller_interface
+[7.844s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/environment/ament_prefix_path.sh
+[7.844s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/environment/ament_prefix_path.dsv
+[7.844s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/environment/path.sh
+[7.844s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/environment/path.dsv
+[7.844s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/local_setup.bash
+[7.844s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/local_setup.sh
+[7.844s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/local_setup.zsh
+[7.845s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/local_setup.dsv
+[7.845s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/package.dsv
+[7.845s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/ament_index/resource_index/packages/controller_interface
+[7.845s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.845s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+[7.845s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/cmake/ament_cmake_export_libraries-extras.cmake
+[7.845s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/cmake/controller_interfaceConfig.cmake
+[7.845s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/cmake/controller_interfaceConfig-version.cmake
+[7.845s] -- Installing: /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/controller_interface/share/controller_interface/package.xml
+[7.846s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_interface' returned '0': AMENT_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs:/opt/ros/foxy:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/hardware_interface/lib:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/build/controller_interface

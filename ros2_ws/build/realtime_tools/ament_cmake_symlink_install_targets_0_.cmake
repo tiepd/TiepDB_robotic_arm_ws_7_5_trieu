@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/realtime_tools/librealtime_tools.a" "TARGETS" "realtime_tools" "ARCHIVE_DESTINATION" "lib" "LIBRARY_DESTINATION" "lib" "RUNTIME_DESTINATION" "bin")

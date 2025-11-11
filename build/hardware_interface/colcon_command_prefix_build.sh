@@ -1,0 +1,3 @@
+# generated from colcon_core/shell/template/command_prefix.sh.em
+. "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/control_msgs/share/control_msgs/package.sh"
+. "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/install/ros2_control_test_assets/share/ros2_control_test_assets/package.sh"

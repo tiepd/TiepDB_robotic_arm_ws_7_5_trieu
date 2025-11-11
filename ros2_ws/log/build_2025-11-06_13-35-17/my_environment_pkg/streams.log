@@ -1,0 +1,35 @@
+[0.682s] Invoking command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg': PS1=(rosrl) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg/prefix_override:/home/tiepdb/venvs/rosrl/lib/python3.8/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/lib/python3.8/site-packages:${PYTHONPATH} /home/tiepdb/venvs/rosrl/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg/build --no-deps symlink_data
+[0.891s] running develop
+[0.916s] running egg_info
+[0.916s] creating my_environment_pkg.egg-info
+[0.917s] writing my_environment_pkg.egg-info/PKG-INFO
+[0.917s] writing dependency_links to my_environment_pkg.egg-info/dependency_links.txt
+[0.917s] writing entry points to my_environment_pkg.egg-info/entry_points.txt
+[0.917s] writing requirements to my_environment_pkg.egg-info/requires.txt
+[0.917s] writing top-level names to my_environment_pkg.egg-info/top_level.txt
+[0.917s] writing manifest file 'my_environment_pkg.egg-info/SOURCES.txt'
+[0.945s] reading manifest file 'my_environment_pkg.egg-info/SOURCES.txt'
+[0.945s] writing manifest file 'my_environment_pkg.egg-info/SOURCES.txt'
+[0.945s] running build_ext
+[0.945s] Creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/lib/python3.8/site-packages/site.py
+[0.945s] Creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/lib/python3.8/site-packages/my-environment-pkg.egg-link (link to .)
+[0.945s] Installing data_collection script to /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/lib/my_environment_pkg
+[0.945s] Installing main_rl_environment script to /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/lib/my_environment_pkg
+[0.945s] Installing pick_and_place script to /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/lib/my_environment_pkg
+[0.945s] Installing run_environment script to /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/lib/my_environment_pkg
+[0.945s] 
+[0.945s] Installed /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg
+[0.945s] running symlink_data
+[0.945s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/ament_index
+[0.945s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/ament_index/resource_index
+[0.945s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/ament_index/resource_index/packages
+[0.945s] symbolically linking /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg/resource/my_environment_pkg -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/ament_index/resource_index/packages
+[0.945s] symbolically linking /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg/package.xml -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/my_environment_pkg
+[0.945s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/my_environment_pkg/launch
+[0.946s] symbolically linking /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg/launch/my_environment_backup_Main.launch.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/my_environment_pkg/launch
+[0.946s] symbolically linking /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg/launch/my_environment.launch.py -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/my_environment_pkg/launch
+[0.946s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/my_environment_pkg/rviz
+[0.946s] symbolically linking /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg/rviz/my_rviz_env.rviz -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/my_environment_pkg/rviz
+[0.946s] creating /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/my_environment_pkg/worlds
+[0.946s] symbolically linking /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg/worlds/my_world.world -> /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/share/my_environment_pkg/worlds
+[0.994s] Invoked command in '/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg' returned '0': PS1=(rosrl) \[\e]0;\u@\h: \w\a\]${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w\[\033[00m\]\$ PYTHONPATH=/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg/prefix_override:/home/tiepdb/venvs/rosrl/lib/python3.8/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/install/my_environment_pkg/lib/python3.8/site-packages:${PYTHONPATH} /home/tiepdb/venvs/rosrl/bin/python -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/build/my_environment_pkg/build --no-deps symlink_data

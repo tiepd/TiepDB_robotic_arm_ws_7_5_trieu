@@ -1,0 +1,20 @@
+{
+  "package_name": "control_msgs",
+  "non_idl_tuples": [
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:msg/DynamicJointState.msg",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:msg/GripperCommand.msg",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:msg/InterfaceValue.msg",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:msg/JointControllerState.msg",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:msg/JointJog.msg",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:msg/JointTolerance.msg",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:msg/JointTrajectoryControllerState.msg",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:msg/PidState.msg",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:srv/QueryCalibrationState.srv",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:srv/QueryTrajectoryState.srv",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:action/FollowJointTrajectory.action",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:action/GripperCommand.action",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:action/JointTrajectory.action",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:action/PointHead.action",
+    "/home/tiepdb/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/src/ros-controls/control_msgs/control_msgs:action/SingleJointPosition.action"
+  ]
+}
