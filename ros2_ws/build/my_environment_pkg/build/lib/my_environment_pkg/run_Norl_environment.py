@@ -81,7 +81,7 @@ def main(args=None):
 
     # ====== cấu hình chạy gốc (GIỮ NGUYÊN) ======
     num_episodes = 9
-    episonde_horizont = 55
+    episonde_horizont = 35
 
     # ====== chuẩn bị CSV ======
     fobj, logw, fpath = _new_csv_writer()

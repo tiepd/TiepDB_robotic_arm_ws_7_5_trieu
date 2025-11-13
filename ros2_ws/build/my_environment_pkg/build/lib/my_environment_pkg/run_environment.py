@@ -28,8 +28,8 @@ from .metrics_logger import EpisodeCSVLogger  # <— GHI LOG CSV
 
 # ================== CHẾ ĐỘ ==================
 MODE               = "demo"      # "train" hoặc "demo"
-NUM_EPISODES_TRAIN = 20           # đổi 10/40 tuỳ bạn
-NUM_EPISODES_DEMO  = 9
+NUM_EPISODES_TRAIN = 40           # đổi 10/40 tuỳ bạn
+NUM_EPISODES_DEMO  = 15
 EPISODE_HORIZON    = 5
 
 # =============== RL PARAMS ==================

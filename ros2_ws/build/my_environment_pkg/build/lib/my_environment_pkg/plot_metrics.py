@@ -200,7 +200,7 @@ if __name__ == "__main__":
     LOG_DIR = os.path.expanduser("~/TiepDB_robotic_arm_ws_7_5_trieu/ros2_ws/rl_logs")
 
     # tìm file RL mới nhất
-    files = sorted(glob.glob(os.path.join(LOG_DIR, "*no_rl_random*.csv"))) #no_rl_random // ddpg_train
+    files = sorted(glob.glob(os.path.join(LOG_DIR, "*ddpg_train*.csv"))) #no_rl_random // ddpg_train
     if not files:
         print("No training logs found.")
         exit(0)
@@ -214,13 +214,13 @@ if __name__ == "__main__":
     plot_learning_curves(
         train_csv,
         random_csv=rand_csv,
-        out_png=os.path.join(LOG_DIR, "learning_curves_No_RL.png")
+        out_png=os.path.join(LOG_DIR, "learning_curves_ddpg_train_RL.png")
     )
 
     plot_trajectories(
         train_csv,
-        out_png=os.path.join(LOG_DIR, "traj_3d_No_RL.png"),
+        out_png=os.path.join(LOG_DIR, "traj_3d_ddpg_train_RL.png"),
         episodes=None,
-        max_points=200
+        max_points=1000
     )
 
